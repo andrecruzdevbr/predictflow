@@ -1,0 +1,4 @@
+jupyter>=1.0,<2
+ipykernel>=6.29,<7
+matplotlib>=3.8,<4
+seaborn>=0.13,<1

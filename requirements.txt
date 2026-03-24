@@ -1,0 +1,20 @@
+# Core
+numpy>=1.24,<3
+pandas>=2.0,<3
+scikit-learn>=1.3,<2
+joblib>=1.3,<2
+
+# Séries temporais
+prophet>=1.1.5,<2
+
+# Serviços
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+streamlit>=1.32,<2
+pydantic>=2.6,<3
+
+# Dashboard
+plotly>=5.18,<6
+openpyxl>=3.1,<4
+
+# Notebooks (opcional): pip install -r requirements-notebook.txt
